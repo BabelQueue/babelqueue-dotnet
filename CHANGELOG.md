@@ -9,6 +9,10 @@ The envelope wire format is versioned separately by `meta.schema_version`
 
 ## [Unreleased]
 
+### Changed
+
+- Vendored conformance suite updated to v1.13.0 and the `identity_verdict` expected case count raised from 97 to 127 (ADR-0045, X-30). No code change: a lone UTF-16 surrogate escape anywhere in a body (a string value or a member name) was already poison through `BodyVerdict.Classify`, so every new case passes as is. CI pins `BQ_CONFORMANCE_VERSION` 1.13.0 (`fetch.sh` is unchanged, so `BQ_FETCH_SH_SHA256` stays). No wire change (`schema_version: 1`).
+
 ## [1.15.0] - 2026-11-11
 
 Brings the opt-in payload validator (ADR-0024, `BabelQueue.Schema`) to parity with the other SDKs, as locked by the
