@@ -67,7 +67,7 @@ public sealed class OtelConformanceTests
         // core-scope section added in conformance v1.7.0 (ADR-0036 decision 4); vendored here with v1.9.0
         var cases = Cases("identity_verdict");
 
-        Assert.Equal(97, cases.Count);
+        Assert.Equal(127, cases.Count);
         var violations = cases.SelectMany(OtelConformanceRunner.IdentityVerdict).ToList();
         Assert.True(violations.Count == 0, string.Join(Environment.NewLine, violations));
     }
