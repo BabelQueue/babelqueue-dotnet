@@ -16,16 +16,16 @@
 
     <!-- NuGet package metadata -->
     <PackageId>BabelQueue.Core</PackageId>
-    <Version>1.15.0</Version>
+    <Version>1.15.1</Version>
     <Authors>Muhammet Şafak</Authors>
     <Company>BabelQueue</Company>
-    <Description>Polyglot Queues, Simplified — the framework-agnostic .NET core: the canonical BabelQueue wire-envelope codec, contracts and dead-letter helpers. Zero dependencies.</Description>
+    <Description>BabelQueue: cross-language queue jobs over one strict, versioned JSON envelope, no PHP serialize() — the .NET core: envelope codec, contracts and dead-letter helpers.</Description>
     <PackageProjectUrl>https://babelqueue.com</PackageProjectUrl>
     <RepositoryUrl>https://github.com/BabelQueue/babelqueue-dotnet</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageTags>queue;polyglot;microservices;json;envelope;messaging;rabbitmq;redis</PackageTags>
+    <PackageTags>babelqueue;queue;message-queue;polyglot;cross-language;interoperability;message-envelope;json;messaging;microservices;dotnet;envelope</PackageTags>
     <Copyright>Copyright (c) 2026 Muhammet Şafak</Copyright>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
